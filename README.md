@@ -60,7 +60,7 @@ I build software that real teams rely on every day, and I make it smarter with A
 | **Vortex POS** | Point-of-sale system | Built |
 | **Facturasaurus** | Electronic invoicing for El Salvador | In progress |
 | **Activos SV** | Asset alerts delivered through Telegram | Built |
-| **Liga Callejera** | Street soccer league app | In progress |
+| **Los Convocados** | Street soccer league app | In progress |
 
 ### 🛠️ Tech stack
 
