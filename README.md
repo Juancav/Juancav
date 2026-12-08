@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Tech Lead · Senior Full-Stack & AI Engineer</b><br>
-  7+ years building production software · Founder of <a href="https://develovers.technology">Develovers</a><br>
+  9+ years building production software · Founder of <a href="https://develovers.technology">Develovers</a><br>
   📍 El Salvador · 🕐 UTC-6 (same working hours as US Central Time)
 </p>
 
@@ -40,13 +40,13 @@ I build software that real teams rely on every day, and I make it smarter with A
 - Automated manual processes so the company could scale operations without growing headcount.
 - Published mobile apps to the App Store and Google Play, built PWAs, and maintained WordPress sites with custom integrations.
 
-**Full-Stack Developer · Productos Alimenticios Bocadeli** — *2019 – 2021*
+**Application Developer · Productos Alimenticios Bocadeli** — *Feb 2019 – Nov 2021*
 - Built an admin console for the sales department to manage inventory and equipment deliveries (PHP, CodeIgniter 3).
 
-**Data Entry → In-house Developer · Construction & earthworks company** — *2018 – 2019*
-- Built my first business application: started in Microsoft Access, then rebuilt it in C# (.NET) with SQL Server.
+**Project Administrative Assistant & Database Developer · Terracería Salvadoreña** — *Aug 2017 – Jan 2019*
+- Built my first business applications: purchase-record and purchase-order databases in C# and SQL Server, supporting construction projects worth $9.3M and $1.8M.
 
-**Education:** Software Development technical program (all coursework except the final term) · Power BI training · Mostly self-taught and learning fast, on real production systems.
+**Education:** Computer Systems Engineering technical degree, ITCA-FEPADE (all coursework except the final term) · Power BI training · Mostly self-taught and learning fast, on real production systems.
 
 ### 🧩 Products I've built at [Develovers](https://develovers.technology)
 
