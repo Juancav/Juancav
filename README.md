@@ -3,13 +3,12 @@
 <p align="center">
   <b>Tech Lead · Senior Full-Stack & AI Engineer</b><br>
   7+ years building production software · Founder of <a href="https://develovers.technology">Develovers</a><br>
-  📍 El Salvador · 🕐 UTC-6 (same working hours as US Central Time) · 🌎 Open to remote roles
+  📍 El Salvador · 🕐 UTC-6 (same working hours as US Central Time)
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/juan-villalta-5a6913175/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:juancav1997@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://develovers.technology"><img src="https://img.shields.io/badge/Develovers-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 </p>
 
 ---
@@ -25,7 +24,7 @@ I build software that real teams rely on every day, and I make it smarter with A
 
 ### 🏆 Highlights
 
-- 💰 **Replaced a per-seat legacy dialer with a native VoIP platform, saving ~$1,500/month (~$18K/year).** FreeSWITCH on AWS EC2, a carrier SIP trunk over a site-to-site IPsec VPN, and in-browser calling with WebRTC. It serves 100+ users and ~1,500 calls a day.
+- 💰 **Replaced a per-seat legacy dialer with a native VoIP platform, saving about $1,500/month ($18K/year).** FreeSWITCH on AWS EC2, a carrier SIP trunk over a site-to-site IPsec VPN, and in-browser calling with WebRTC. It serves 100+ users and about 1,500 calls a day.
 - 🌎 **Built a multi-country HR & payroll platform (HRIS)** covering the full employee lifecycle: recruiting, contracts, payroll, bank transfers, payslips, vacations and sick leave. It runs across Guatemala, El Salvador and Nicaragua, plus remote employees in other countries.
 - 🤖 **Built an AI agent engine with an internal MCP server written in PHP**, connecting AI agents directly to the company's core platform.
 - 🗣️ **Shipped a bilingual (Spanish/English) AI voice coach** on the OpenAI Realtime API, used by active students, plus a coach portal and CSAT tracking for the student experience.
@@ -51,7 +50,7 @@ I build software that real teams rely on every day, and I make it smarter with A
 
 ### 🧩 Products I've built at [Develovers](https://develovers.technology)
 
-*Private repositories. Happy to walk through the code and architecture in an interview.*
+*Private repositories. Happy to walk through the code and architecture.*
 
 | Product | What it does | Status |
 |---|---|---|
